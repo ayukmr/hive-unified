@@ -5,6 +5,7 @@ from ..game import Game
 from ..utils import TURNS, load_map
 
 IDS = ['self', 'pollen', 'nectar', 'honey']
+random.shuffle(IDS)
 
 class Runner:
     def __init__(self, move_fn, copy, headless):
