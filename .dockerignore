@@ -1,0 +1,11 @@
+.git
+*.pyc
+
+.DS_Store
+
+.venv
+__pycache__
+
+out
+dist
+build
